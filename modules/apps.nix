@@ -51,6 +51,9 @@
     # Load testing
     k6
 
+    # Infrastructure
+    terraform
+
   ];
 
   environment.variables.EDITOR = "nvim";
